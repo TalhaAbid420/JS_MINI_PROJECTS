@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f1ea;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2.5rem;
+  width: 420px;
+  min-height: 280px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: 1.4rem;
+  color: #2b2b2b;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.state {
+  text-align: center;
+  color: #555;
+}
+
+.progress {
+  font-size: 0.85rem;
+  color: #999;
+  margin: 0 0 0.5rem;
+  text-align: left;
+}
+
+.question {
+  font-size: 1.1rem;
+  color: #2b2b2b;
+  margin: 0 0 1.25rem;
+  text-align: left;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.option-btn {
+  text-align: left;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  background: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.option-btn:hover {
+  border-color: #b5562f;
+}
+
+.option-btn.correct {
+  background: #e3f4e3;
+  border-color: #4caf50;
+}
+
+.option-btn.incorrect {
+  background: #fbe3e3;
+  border-color: #e53935;
+}
+
+.option-btn:disabled {
+  cursor: default;
+}
+
+.result-score {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #b5562f;
+  margin-bottom: 1rem;
+}
+
+#retryBtn,
+#retryFromErrorBtn {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  background: #2b2b2b;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+#retryBtn:hover,
+#retryFromErrorBtn:hover {
+  background: #b5562f;
+}

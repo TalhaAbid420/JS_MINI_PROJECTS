@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f1ea;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2.5rem 3rem;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  color: #2b2b2b;
+}
+
+.count {
+  font-size: 4rem;
+  font-weight: 700;
+  margin: 0.5rem 0 1.5rem;
+  color: #b5562f;
+  min-width: 4ch;
+}
+
+.buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  background: #2b2b2b;
+  color: white;
+  transition: background 0.15s ease;
+}
+
+button:hover {
+  background: #b5562f;
+}
+
+#resetBtn {
+  background: #999;
+  font-size: 0.9rem;
+}
+
+#resetBtn:hover {
+  background: #777;
+}
+
+.step-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+#stepInput {
+  width: 5ch;
+  padding: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>JS Quiz</h1>
+
+    <div id="loadingState" class="state">Loading questions...</div>
+
+    <div id="quizState" class="state hidden">
+      <p class="progress" id="progressLabel"></p>
+      <p class="question" id="questionText"></p>
+      <div class="options" id="optionsContainer"></div>
+    </div>
+
+    <div id="resultState" class="state hidden">
+      <p class="result-score" id="scoreText"></p>
+      <button id="retryBtn" type="button">Try again</button>
+    </div>
+
+    <div id="errorState" class="state hidden">
+      <p>Couldn't load questions. Please try again.</p>
+      <button id="retryFromErrorBtn" type="button">Retry</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
